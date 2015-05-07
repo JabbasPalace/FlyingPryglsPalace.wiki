@@ -14,22 +14,22 @@ Each player can move up, down, left, right and all diagonal directions.
 
 Player 1:
  
-Move up: Arrow key up  
-Move down: Arrow key down  
-Move right: Arrow key right  
-Move left: Arrow key left.  
-Move diagonally: Mix of two arrow keys, e.g. arrow key right and arrow key up to move diagonally up while moving right.     
-Fire projectile: Right control.  
-Choose Frostball: Numpad key 1.  
-Choose Fireball: Numpad key 2.  
+**Move up:** Arrow key up  
+**Move down:** Arrow key down  
+**Move right:** Arrow key right  
+**Move left:** Arrow key left.  
+**Move diagonally:** Mix of two arrow keys, e.g. arrow key right and arrow key up to move diagonally up while moving right.     
+**Fire projectile:** Right control.  
+**Choose Frostball:** Numpad key 1.  
+**Choose Fireball:** Numpad key 2.  
 
 Player 2:   
-Move up: W  
-Move down: S  
-Move right: D  
-Move left: A  
-Move diagonally: Mix of two WASD keys, e.g. D and W to move diagonally up while moving right.   
-Fire projectile: Space  
-Choose Frostball:  1.  
-Choose Fireball:  2.   
+**Move up:** W  
+**Move down:** S  
+**Move right:** D  
+**Move left:** A  
+**Move diagonally:** Mix of two WASD keys, e.g. D and W to move diagonally up while moving right.   
+**Fire projectile:** Space  
+**Choose Frostball:**  1.  
+**Choose Fireball:**  2.   
   
