@@ -8,6 +8,23 @@ There are also obstacles, in the shape of flames, spawned randomly on the map wh
 Walking into an obstacle, will decrease your health and remove your powerup, but it will also remove the slow effect from being hit by a frostball. Players can also shoot fireballs through the obstacles to increase the speed of the fireball. Frostballs will remove the obstacles. Removing an obstacle will spawn a new one at a random location. There will always be ten obstacles.  
 The goal of the game is to get the other player to reach 0 health. Both players start with 100 health.  
 
+# System description
+
+1. MainClass is where everything else is put to use. Files a stored in the Game Container using void init(gamecontainer),
+Inputs, such as keypresses, are listened to through the void update(gamecontainer, delta), where animations are also controlled. 
+Everything that needs to be drawn is called in the void render(gamecontainer, graphics) function, and collision between all the objects
+in the game is run through the void collision(player, obstacle), and pcollision(player, powerup) functions.
+
+2. Player Class is where all the data needed to create a controllable player is allocated. I.e. its X and Y positions, its sprites, animations an so forth.
+
+3. Projectile Class is using Player coordinates to know in which direction it should shoot. It takes images, duration (integers used to determain how often, 
+and for how long each sprite should be drawn in the renderer)It also takes input through keypresses, enabling a player to shoot and switch between two different kind of weapons. 
+
+4. Obstacle Class is alot like the Projectile Class. It gets an random position from a random Integer function, and check for player position ( to avoid collision upon spawn )
+before an instance of it is added to the ArrayList located in main, and afterwards drawn in the renderer. It damages the player upon impact and restores the players movement speed to default.
+
+5. Powerup Class also checks for collision with player. Unlike the Obstacle Class, the Powerup adds a more movement speed to a given player. There can only spawn
+1 obstacle at a time. 
  
 ## Controls
 Each player can move up, down, left, right and all diagonal directions.
