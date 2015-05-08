@@ -49,4 +49,7 @@ Player 2:
 **Fire projectile:** Space  
 **Choose Frostball:**  1.  
 **Choose Fireball:**  2.   
-  
+
+## UML Diagram
+
+![](http://i.imgur.com/udeTGSU.png)
